@@ -1,0 +1,11 @@
+## Livestock Overhaul Compatibility
+
+LO should be compatible with most cooking mods, as long as they’ve set up their tags correctly. 
+
+It’s especially compatible with Fortuitous Feasts, as it’s naturally made to do so.
+
+It should also be compatible with any biome-changing mods, since O-Animals simply replace any existing vanilla counterpart that has already spawned.
+
+LO is addon-friendly! If you have an issue while making your own addon for it, let me know on Discord and I’ll try my best to help.
+
+If you have any compat suggestions, you can suggest them in the Discord :)
