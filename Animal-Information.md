@@ -1,0 +1,57 @@
+## The Horse
+
+O-Horses can carry your saddlebags, as they’re quite a bit bigger than vanilla horses. They also have the potential to run faster, depending on if you find yourself a swift one. O-Horses, when saddled, stay where you left them (ground tie) and don’t wander off, unlike their vanilla counterparts.
+
+Overhauled horses come in over 900 different variants and 4 different breeds. These breeds include Draft, Warmblood, Stock, and Pony.
+
+The Stock horse spawns naturally in the world and can be bred for a 1-in-5 chance of getting a random breed.
+
+You can place armor or carpets on your horses, mules and donkeys.
+
+
+## The Cow
+
+O-Cows, on the other hand, drop lots of meat, leather, and bones. They also come in over 400 different variants (horns included). Cows can be milked to make cheese.
+
+O-Cows naturally run from O-Horses, and herd with eachother. You can use this to your advantage to drive up to 8 cattle in a herd with your horse.
+
+
+## The Donkey & The Mule
+
+O-Donkeys/ O-Mules can still carry chests, but they can also be armored. They also protect your livestock from wolves, running them off from your herd(s).
+
+O-Donkeys and O-Mules can come in as many patterns as horses. However, wild donkeys spawn naturally plain. To get a patterned donkey, you’ll have to breed it over a few generations.
+
+Baby O-Mules can take on the pattern from the horse parent or the donkey parent.
+
+
+## The Sheep
+
+O-Sheep drop wool, meat, and bones. They can also be sheared, and milked for sheep cheese.
+
+
+## The Pig
+
+Vanilla pigs and O-Pigs have a lot in common. The only difference is that O-Pigs drop a lot of meat, and they come in lots of different variants.
+
+
+:overhauled_livestock: Livestock Overhaul: The Llama
+
+O-Llamas can carry your items just like vanilla llamas. They can also be milked for llama cheese, and killed for meat and wool.
+
+
+## The Salmon & The Cod
+
+O-Salmon and O-Cod drop themselves still, but they also drop bonemeal, fish oil, and sometimes roe. Fish Oil can be used for weak regeneration.
+
+
+## The Chicken
+
+O-Chickens drop meat, feathers, and bones. They also come in many different variants, and lay eggs like usual.
+
+You can use eggs to make Egg Salad.
+
+
+## The Rabbit
+
+O-Rabbits drop rabbit hide and meat. They can also be bred to have different patterns.
