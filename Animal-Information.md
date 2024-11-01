@@ -11,7 +11,7 @@ You can place armor or carpets on your horses, mules and donkeys.
 
 ## The Cow
 
-O-Cows, on the other hand, drop lots of meat, leather, and bones. They also come in over 400 different variants (horns included). Cows can be milked to make cheese.
+O-Cows drop lots of meat, leather, and bones. They also come in over 400 different variants (horns included). Cows can be milked to make cheese.
 
 O-Cows naturally run from O-Horses, and herd with eachother. You can use this to your advantage to drive up to 8 cattle in a herd with your horse.
 
