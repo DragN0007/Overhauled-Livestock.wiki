@@ -35,7 +35,7 @@ O-Sheep drop wool, meat, and bones. They can also be sheared, and milked for she
 Vanilla pigs and O-Pigs have a lot in common. The only difference is that O-Pigs drop a lot of meat, and they come in lots of different variants.
 
 
-:overhauled_livestock: Livestock Overhaul: The Llama
+## The Llama
 
 O-Llamas can carry your items just like vanilla llamas. They can also be milked for llama cheese, and killed for meat and wool.
 
