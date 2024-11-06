@@ -1,4 +1,4 @@
-Genders are not entirely added yet. However, I am ‘segwaying’ into adding them. Keep in mind that not all of these features are added, nor do genders matter with breeding yet.
+Genders are not entirely added. However, I am ‘segwaying’ into adding them. Keep in mind that not all of these features are added, nor do genders matter with breeding yet.
 
 # How to Tell
 
