@@ -2,7 +2,7 @@ Genders are not entirely added. However, I am ‘segwaying’ into adding them. 
 
 # How to Tell
 
--Horses, Mules, & Donkeys will have a small gender icon in their GUIs.
+-Horses, Mules, Donkeys & Camels will have a small gender icon in their GUIs.
 
 -Female cows will have udders. All cows can have the same horn types, so the only gender identifier is udders. Female cows can also be milked.
 
