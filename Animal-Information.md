@@ -60,7 +60,7 @@ O-Rabbits drop rabbit hide and meat. They can also be bred to have different pat
 
 O-Camels are exclusive to 1.20.1(+) versions. They drop meat, leather, and bones, and can be saddled and ridden, along with carpeted. Camels are far faster than horses on sand, and can be right-clicked with a bucket every 5 minutes~ for water.
 
-They come in lots of different patterns and colors. You can tame and breed Camels with Cacti.
+They come in lots of different patterns and colors. You can tame and breed Camels with cacti.
 
 ## The Ox
 
