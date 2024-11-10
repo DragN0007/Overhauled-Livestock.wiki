@@ -4,7 +4,7 @@ Livestock Overhaul has a built-in, manual “Failsafe” for if it needs to be r
 
 **If you want to remove the mod, you should:**
 
-1. Open the Livestock Overhaul config and off all entity replacers (turn to “false”)
+1. Open the Livestock Overhaul config and turn off all entity replacers (turn to “false”)
 
 2. Turn on the “Failsafe Vanilla Replacer” (turn to “true)
 
