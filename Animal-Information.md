@@ -60,8 +60,9 @@ O-Rabbits drop rabbit hide and meat. They can also be bred to have different pat
 
 O-Camels are exclusive to 1.20.1(+) versions. They drop meat, leather, and bones, and can be saddled and ridden, along with carpeted. Camels are far faster than horses on sand, and can be right-clicked with a bucket every 5 minutes~ for water.
 
-They come in lots of different patterns and colors.
+They come in lots of different patterns and colors. You can tame and breed Camels with Cacti.
 
 ## The Ox
 
-Oxen are large, stout cattle that can carry saddlebags and be saddled. Oxen can hold far more than a horse, but they’re pretty slow and can’t be armored or carpeted. There’s a 1-in-5 chance to breed an Ox with two parent cows. Oxen can also provide milk, and can be killed for even more meat than cows. Two Oxen can be bred with the same breeding foods as horses.
+Oxen are large, stout cattle that can carry saddlebags and be saddled. Oxen can hold far more than a horse, but they’re pretty slow and can’t be armored or carpeted. There’s a 1-in-5 chance to breed an Ox with two parent cows. Oxen can also provide milk, and can be killed for even more meat than cows. 
+Two Oxen can be bred with the same breeding foods as horses, and tamed with the same tame foods.
