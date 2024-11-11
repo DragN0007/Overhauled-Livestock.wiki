@@ -54,7 +54,7 @@ You can use eggs to make Egg Salad.
 
 ## The Rabbit
 
-O-Rabbits drop rabbit hide and meat. They can also be bred to have different patterns.
+O-Rabbits drop rabbit hide and meat. They can also be bred to have different patterns and tamed with veggies.
 
 ## The Camel (1.20.1)
 
