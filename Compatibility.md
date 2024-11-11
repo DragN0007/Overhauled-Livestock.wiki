@@ -3,7 +3,7 @@
 LO should be compatible with most cooking mods, as long as they’ve set up their tags correctly.
 It’s especially compatible with Fortuitous Feasts, as it’s naturally made to do so.
 
-LO has built-in cow and sheep herding compatibility with some other mods that add horses, along with the usual LO and vanilla horses. Currently, they can also be herded with  Realistic Horse Genetics’ and Star Worm Equestrian Mod’s horses.
+LO has built-in cow and sheep herding compatibility with some other mods that add horses, along with the usual LO and vanilla horses.
 
 It should also be compatible with any biome-changing mods, since O-Animals simply replace any existing vanilla counterpart that has already spawned.
 
