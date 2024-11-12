@@ -8,10 +8,8 @@ Genders are not entirely added. However, I am ‘segwaying’ into adding them. 
 
 -Male sheep will have long or curly horns. Female sheep will have short or no horns. Female sheep can also be milked.
 
--Male pigs will have tusks, females will not.
+-Male pigs will have tusks, females will not. 
 
-**Still working on ideas for:**
+-Female rabbits will be slightly larger than males.
 
--Rabbits
-
--Llamas
+-Male llamas will be larger than females.
