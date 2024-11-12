@@ -10,7 +10,7 @@ The animal replacers can be turned on and off individually. Just want the overha
 
 Gender features (fully added in 1.3) are on by default, but can be turned off. There are two gender configs:
 
-Genders Affect Bi-Products and Genders Affect Breeding
+Genders Affect Bi-Products (1.2) and Genders Affect Breeding (1.3)
 
 If Genders Affect Bi-Products is on, things like milk and eggs can only be obtained from female animals.
 
