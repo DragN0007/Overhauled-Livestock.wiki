@@ -1,0 +1,23 @@
+## Livestock Overhaul Configs
+
+Livestock Overhaul comes with lots of configs so you can easily turn on and off different features of your choosing.
+
+## Animal Replacers
+
+The animal replacers can be turned on and off individually. Just want the overhauled cows, for example? You can turn everything else off and just keep your O-Cows. 
+
+## Gender Configs
+
+Gender features (fully added in 1.3) are on by default, but can be turned off. There are two gender configs:
+
+Genders Affect Bi-Products and Genders Affect Breeding
+
+If Genders Affect Bi-Products is on, things like milk and eggs can only be obtained from female animals.
+
+If Genders Affect Breeding is on, only a male and a female can produce a baby, and only the female can actually have the baby.
+
+If both are turned off, animals will still have their gender dimorphism or GUI icon, but they won’t affect any bi-product production or have any breeding limitations based on it.
+
+## Render Horse Saddlebags
+
+This config is removed in 1.3+, as you can now shear the chests off of any overhauled mounts. However, in any versions before that, the Render Horse Saddlebags config could be used to turn off the chests (visually) on any saddlebagged o-mount. 
