@@ -1,6 +1,8 @@
-Genders are not entirely added. However, I am ‘segwaying’ into adding them. Keep in mind that not all of these features are added, nor do genders matter with breeding yet.
+Genders are added in the 1.3 update.
 
 # How to Tell
+
+There’s a “Gender Test Strip” item that can be used on equines, camels, llamas and rabbits.
 
 -Horses, Mules, Donkeys & Camels will have a small gender icon in their GUIs.
 
@@ -10,6 +12,6 @@ Genders are not entirely added. However, I am ‘segwaying’ into adding them. 
 
 -Male pigs will have tusks, females will not. 
 
--Female rabbits will be slightly larger than males.
+-Rabbits have no dimorphism. Test strips are the best way to go.
 
--Male llamas will be larger than females.
+-Llamas have no dimorphism. Test strips are the best way to go.
