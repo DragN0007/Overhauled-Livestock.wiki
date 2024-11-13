@@ -2,7 +2,7 @@ Genders are added in the 1.3 update.
 
 # How to Tell
 
-There’s a “Gender Test Strip” item that can be used on equines, camels, llamas and rabbits.
+There’s a “Gender Test Strip” item that can be used on equines, camels, llamas and rabbits. It can be crafted with 2 paper, and will turn pink or blue based on the gender of the right-clicked animal. You can reuse the strips by crafting them back into blank ones.
 
 -Horses, Mules, Donkeys & Camels will have a small gender icon in their GUIs.
 
