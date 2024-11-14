@@ -11,3 +11,11 @@ LO mounts have a couple new controls.
 **B** - Bow Emote
 
 **P** - Piaffe Emote
+
+# Equines Only
+
+**G** - Wave Emote
+
+**L** - Levade Emote
+
+**Down Arrow** (whilst walking) - Spanish Walk
