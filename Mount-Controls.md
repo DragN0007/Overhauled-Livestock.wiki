@@ -6,16 +6,16 @@ LO mounts have a couple new controls.
 
 **L ALT** - Slow Down Gait
 
-# Equines & Camels Only
+## Equines & Camels Only
 
 **B** - Bow Emote
 
 **P** - Piaffe Emote
 
-# Equines Only
+## Equines Only
 
-**G** - Wave Emote
+**G** - Wave Emote (1.3)
 
-**L** - Levade Emote
+**L** - Levade Emote (1.3)
 
-**Down Arrow** (whilst walking) - Spanish Walk
+**Down Arrow** (whilst walking) - Spanish Walk (1.3)
