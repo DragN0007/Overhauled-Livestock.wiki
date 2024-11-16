@@ -18,4 +18,4 @@ LO mounts have a couple new controls.
 
 **L** - Levade Emote (1.3)
 
-**Down Arrow** (whilst walking) - Spanish Walk (1.3)
+**Down Arrow** (whilst walking) - Spanish Walk (1.3) (Horses Only)
