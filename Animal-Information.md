@@ -68,4 +68,4 @@ Oxen are large, stout male cattle that can carry saddlebags and be saddled. Oxen
 
 ## The Mountain Goat
 
-O-Mountain Goats (O-Goat) drop chevon, goat horns and wool, and can be milked for goat milk. They can be carpeted and they can carry chests, along with being able to climb up to 2 blocks vertically and walk atop powdered snow without falling in. They’re also strong enough to carry a player, but can’t be controlled. 
+O-Mountain Goats (O-Goat) drop chevon, goat horns and wool, and can be milked for goat milk. They can be carpeted and can carry chests, along with being able to climb up to 2 blocks vertically and walk atop powdered snow without falling in. They’re also strong enough to carry a player, but can’t be controlled. 
