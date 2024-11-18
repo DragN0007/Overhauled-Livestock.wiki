@@ -15,3 +15,5 @@ There’s a “Gender Test Strip” item that can be used on equines, camels, ll
 -Rabbits have no dimorphism. Test strips are the best way to go.
 
 -Llamas have no dimorphism. Test strips are the best way to go.
+
+-Mountain Goats have two types of horns. Large, curly horns indicate a male, and thin, straight horns indicate a female.
