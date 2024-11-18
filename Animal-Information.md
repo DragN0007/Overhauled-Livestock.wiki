@@ -65,3 +65,7 @@ They come in lots of different patterns and colors. You can tame and breed Camel
 ## The Ox
 
 Oxen are large, stout male cattle that can carry saddlebags and be saddled. Oxen can hold far more than a horse, but they’re pretty slow and can’t be armored or carpeted. There’s a 1-in-5 chance to breed an Ox with two parent cows. Oxen can also provide milk, and can be killed for even more meat than cows. 
+
+## The Mountain Goat
+
+O-Mountain Goats (O-Goat) drop chevon, goat horns and wool, and can be milked for goat milk. They can be carpeted and they can carry chests, along with being able to climb up to 2 blocks vertically and walk atop powdered snow without falling in. They’re also strong enough to carry a player, but can’t be controlled. 
