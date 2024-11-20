@@ -12,3 +12,7 @@ It may not be compatible with other mods that also replace animal spawning with 
 LO is addon-friendly! If you have an issue while making your own addon for it, let me know on Discord and I’ll try my best to help.
 
 If you have any compat suggestions, you can suggest them in the Discord :)
+
+##Known Incompatibilies
+
+-Productive Bees
