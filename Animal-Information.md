@@ -69,3 +69,9 @@ Oxen are large, stout male cattle that can carry saddlebags and be saddled. Oxen
 ## The Mountain Goat (1.20.1)
 
 O-Mountain Goats (O-Goat) drop chevon, goat horns and wool, and can be milked for goat milk. They can be carpeted and can carry chests, along with being able to climb up to 2 blocks vertically and walk atop powdered snow without falling in. They’re also strong enough to carry a player, but can’t be controlled. 
+
+## The Undead Horse (1.20.1)
+
+O-Undead Horses replace both Skeleton and Zombie horses. You can see some of their rotted, exposed bone on the surface of their skin, and they’re also… dusty.
+
+Undead Horses can do pretty much everything a normal Horse can do. However, they don’t have quite as much health, and they aren’t very fast. They can, however, walk atop powdered snow!
