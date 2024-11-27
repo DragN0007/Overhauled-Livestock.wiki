@@ -4,83 +4,164 @@ To spawn in an animal with a specific base color, use Variant.
 To spawn in an animal with a specific pattern, use Overlay.
 To spawn in an animal with a specific breed, use Breed.
 
-Example:
+**Example:**
 
 /summon dragnlivestock:o_horse ~ ~ ~ {Breed:0, Variant:0, Overlay:0}
 
-Examples for coat numbers (horses):
+**Examples for breed numbers (horses):**
+
+0 STOCK
+
+1 DRAFT
+
+2 WARMBLOOD
+
+3 PONY
+
+4 RACER
+
+**Examples for coat numbers (horses):**
 
 0 BAY
+
 1 BAY_ROAN
+
 2 BLACK
+
 3 BLOOD_BAY
+
 4 BLUE
+
 5 BLUE_ROAN
+
 6 BROWN
+
 7 BUCKSKIN
+
 8 CHAMPAGNE
+
 9 CHOCOLATE_ROAN
+
 10 CHESTNUT
+
 11 CREAMY
+
 12 DARK_BAY
+
 13 DARK_BROWN
+
 14 FJORD
+
 15 GREY
+
 16 GRULLO_DUN
+
 17 IVORY
+
 18 LIVER_CHESTNUT
+
 19 PALAMINO
+
 20 PALAMINO_ORANGE
+
 21 SEAL_BAY
+
 22 STRAWBERRY
+
 23 WARM_BLACK
+
 24 WARM_GREY
+
 25 WHITE
+
 26 DAPPLE_BLUE
+
 27 DAPPLE_BROWN
+
 28 DAPPLE_GREY
+
 29 DAPPLE_RED
+
 30 CREAM
 
-Examples for pattern numbers (horses):
+**Examples for pattern numbers (horses):**
 
 0 NONE
+
 1 APPALOOSA
+
 2 BALD
+
 3 BLANKET_APPALOOSA
+
 4 BLAZE
+
 5 BLIND_EYES
+
 6 BLIND_EYES
+
 7 BLUE_EYES
+
 8 BROWN_EYES
+
 9 FLEABITTEN
+
 10 FULL_SOCKS
+
 11 FULL_SOCKS_FEATHERING
+
 12 GOLD_EYES
+
 13 HALF_SOCKS
+
 14 HALF_SOCKS_FEATHERING
+
 15 OVERO
+
 16 OVERO_SPLASH
+
 17 PAINT
+
 18 PINK_BELLY
+
 19 REVERSED_HALF_SOCKS
+
 20 REVERSED_FULL_SOCKS
+
 21 REVERSED_FULL_SOCKS_FEATHERING
+
 22 REVERSED_HALF_SOCKS_FEATHERING
+
 23 ROAN
+
 24 SNIP
+
 25 SPLASH_OVERO
+
 26 SPLASHED
+
 27 SPLASHED_PAINT
+
 28 SPOTTED
+
 29 STAR
+
 30 TOBIANO
+
 31 ZORSE
+
 32 HALF_SILVER
+
 33 FULL_SILVER
+
 34 CORONET
+
 35 FEW_SPOT_LEOPARD
+
 36 LEOPARD
+
 37 PURE_WHITE
+
 38 RABICANO
+
 39 SNOWCAP
