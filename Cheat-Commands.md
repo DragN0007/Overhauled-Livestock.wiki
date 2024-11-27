@@ -8,7 +8,10 @@ To spawn in an animal with a specific breed, use Breed.
 
 /summon dragnlivestock:o_horse ~ ~ ~ {Breed:0, Variant:0, Overlay:0}
 
-**Examples for breed numbers (horses):**
+A Splashed, Chocolate Roan Warmblood 
+/summon dragnlivestock:o_horse ~ ~ ~ {Breed:2, Variant:9, Overlay:26}
+
+## **Examples for breed numbers (horses):**
 
 0 STOCK
 
@@ -20,7 +23,7 @@ To spawn in an animal with a specific breed, use Breed.
 
 4 RACER
 
-**Examples for coat numbers (horses):**
+## **Examples for coat numbers (horses):**
 
 0 BAY
 
@@ -84,7 +87,7 @@ To spawn in an animal with a specific breed, use Breed.
 
 30 CREAM
 
-**Examples for pattern numbers (horses):**
+## **Examples for pattern numbers (horses):**
 
 0 NONE
 
