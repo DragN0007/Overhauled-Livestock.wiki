@@ -16,3 +16,5 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 ## Known Incompatibilies
 
 -Productive Bees
+
+-Mythic Mounts
