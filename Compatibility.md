@@ -18,3 +18,5 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 -Productive Bees
 
 -Mythic Mounts
+
+-Respawning Animals
