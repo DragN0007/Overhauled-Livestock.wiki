@@ -14,15 +14,21 @@ To spawn in an animal with a specific breed, use Breed.
 
 ## **Examples for breed numbers (horses):**
 
-0 STOCK
+0 MUSTANG
 
-1 DRAFT
+1 ARDENNES
 
-2 WARMBLOOD
+2 KLADRUBER
 
-3 PONY
+3 FJORD
 
-4 RACER
+4 THOROUGHBRED
+
+5 FRIESIAN
+
+6 IRISH COB
+
+7 AMERICAN QUARTER
 
 ## **Examples for coat numbers (horses):**
 
