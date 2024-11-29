@@ -2,7 +2,23 @@
 
 O-Horses can carry your saddlebags, as they’re quite a bit bigger than vanilla horses. They also have the potential to run faster, depending on if you find yourself a swift one. O-Horses, when saddled, stay where you left them (ground tie) and don’t wander off, unlike their vanilla counterparts.
 
-Overhauled horses come in over 1000+ different variants and 7 different breeds. These breeds include Draft, Warmblood, Stock, and Pony.
+Overhauled horses come in over 1000+ different variants and 7 different breeds. These breeds include:
+
+-Mustang
+
+-Ardennes
+
+-Kladruber
+
+-Fjord
+
+-Thoroughbred
+
+-Friesian (1.20.1)
+
+-Irish Cob (1.20.1)
+
+-American Quarter (1.20.1)
 
 The Mustang spawns naturally in the world and can be bred for a 1-in-5 chance of getting a random breed.
 
