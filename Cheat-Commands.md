@@ -8,7 +8,7 @@ To spawn in an animal with a specific breed, use Breed.
 
 /summon dragnlivestock:o_horse ~ ~ ~ {Breed:0, Variant:0, Overlay:0}
 
-**A Splashed, Chocolate Roan Warmblood**
+**A Splashed, Chocolate Roan Kladruber**
 
 /summon dragnlivestock:o_horse ~ ~ ~ {Breed:2, Variant:9, Overlay:26}
 
