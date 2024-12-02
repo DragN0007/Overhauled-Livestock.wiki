@@ -18,6 +18,10 @@ If Genders Affect Breeding is on, only a male and a female can produce a baby, a
 
 If both are turned off, animals will still have their gender dimorphism or GUI icon, but they won’t affect any bi-product production or have any breeding limitations based on it.
 
+## Loot Configs
+
+As of 1.5, you can turn off the O-Animal loot tables so that the animals only drop vanilla drops.
+
 ## Herding Configs
 
 As of 1.5, you can now modify animal herding or turn it off completely. You can set the maximum amount of animals that can herd based on their species.
