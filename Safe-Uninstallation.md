@@ -6,7 +6,7 @@ Livestock Overhaul has a built-in, manual “Failsafe” for if it needs to be r
 
 1. Open the Livestock Overhaul config and turn off all entity replacers (turn to “false”)
 
-2. Turn on the “Failsafe Vanilla Replacer” (turn to “true)
+2. Turn on the “Failsafe Vanilla Replacer” (turn to “true”)
 
 3. Open and run the world. Try to move around and load in your animals so they have a chance to revert back. This will turn all types of LO animals back into vanilla ones.
 
