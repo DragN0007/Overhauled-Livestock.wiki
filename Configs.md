@@ -18,6 +18,10 @@ If Genders Affect Breeding is on, only a male and a female can produce a baby, a
 
 If both are turned off, animals will still have their gender dimorphism or GUI icon, but they won’t affect any bi-product production or have any breeding limitations based on it.
 
-## Render Horse Saddlebags
+## Herding Configs
+
+As of 1.5, you can now modify animal herding or turn it off completely. You can set the maximum amount of animals that can herd based on their species.
+
+## Render Horse Saddlebags (1.2-)
 
 This config is removed in 1.3+, as you can now shear the chests off of any overhauled mounts. However, in any versions before that, the Render Horse Saddlebags config could be used to turn off the chests (visually) on any saddlebagged o-mount. 
