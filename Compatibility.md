@@ -13,7 +13,7 @@ LO is addon-friendly! If you have an issue while making your own addon for it, l
 
 If you have any compat suggestions, you can suggest them in the Discord :)
 
-## Known Incompatibilies
+## Known Incompatibilities
 
 -Productive Bees
 
