@@ -93,3 +93,11 @@ O-Undead Horses replace both Skeleton and Zombie horses. You can see some of the
 Undead Horses can do pretty much everything a normal horse can do. However, they don’t have quite as much health, and they aren’t very fast. They can, however, walk atop powdered snow!
 
 Undead Horses can’t have markings/ patterns like normal horses. They can, however, come in all of the same base colors as O-Horses.
+
+## The Frog (1.20.1)
+
+O-Frogs act quite a bit like their vanilla counterparts. However, they’re now modeled after tree frogs instead, and come in many different colors, patterns, and eye colors. O-Frogs drop Frog Legs which can be cooked.
+
+Any frog can be bred with any other frog; they don’t have genders. Frogs can be bred with **Grubs**. They will drop frog spawn when breeding, of which the player can pick up and place where they please.
+
+Tadpole models are revamped to be much smaller than the original ones. They look the same otherwise.
