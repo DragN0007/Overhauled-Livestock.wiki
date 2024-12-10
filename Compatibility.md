@@ -20,3 +20,5 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 -Mythic Mounts
 
 -Respawning Animals
+
+-Biomes O Plenty (Trees?)
