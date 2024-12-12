@@ -101,3 +101,32 @@ O-Frogs act quite a bit like their vanilla counterparts. However, they’re now 
 Any frog can be bred with any other frog; they don’t have genders. Frogs can be bred with **Grubs** (which can be found in swamps and flower forests). They will drop frog spawn when breeding, of which the player can pick up and place where they please.
 
 Tadpole models are revamped to be much smaller than the original ones. They look the same otherwise.
+
+## The Moobloom (1.20.1)
+
+Mooblooms come in lots of different plant variants. These include:
+
+Wheat (2% Chance in Plains)
+
+Pumpkin (2% Chance in Forests)
+
+Melon (2% Chance in Jungles, Sparse Jungles, and Savannahs)
+
+Carrot (2% Chance in Plains)
+
+Beetroot (2% Chance in Meadows)
+
+Potato (2% Chance in Meadows)
+
+Sweet Berry (2% Chance in Taigas and Snowy Taigas)
+
+Glow Berry (2% Chance in Swamps and Dark Forests)
+
+Azalea (2% Chance in Forests and Birch Forests)
+
+Most Natural Flowers (30% Chance in Flower Forests and Sunflower Plains)
+
+Crop Mooblooms, such as Wheat, Pumpkin, Melon, Beetroot, Carrot, Potato, and Sweet Berry Mooblooms grow their same crop type within a 5x5 radius around them twice as fast as usual crop growth. Just let them wander the field and they'll grow their crops faster than normal!
+
+You can shear all of the Mooblooms to get crops or flowers from them. They'll regrow them in a short amount of time.
+
