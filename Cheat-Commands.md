@@ -30,6 +30,10 @@ To spawn in an animal with a specific breed, use Breed.
 
 7 AMERICAN QUARTER
 
+8 PERCHERON
+
+9 SELLE FRANCAIS
+
 ## **Examples for coat numbers (horses):**
 
 0 BAY
