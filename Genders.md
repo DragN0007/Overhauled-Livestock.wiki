@@ -22,4 +22,4 @@ There’s a “Gender Test Strip” item that can be used on equines, camels, ll
 
 -Frogs have no gender. Because the chemicals in the water are turning the frogs gay.
 
--Mooblooms do not have genders and **cannot be bred**.
+-Mooblooms are visually all female and **cannot be bred**.
