@@ -12,6 +12,8 @@ There’s a “Gender Test Strip” item that can be used on equines, camels, ll
 
 -Male pigs will have tusks, females will not. 
 
+-Male chickens have large, long tails, and females have short tails.
+
 -Rabbits have no dimorphism. Test strips are the best way to go.
 
 -Llamas have no dimorphism. Test strips are the best way to go.
@@ -19,3 +21,5 @@ There’s a “Gender Test Strip” item that can be used on equines, camels, ll
 -Mountain Goats have two types of horns. Large, curly horns indicate a male, and thin, straight horns indicate a female.
 
 -Frogs have no gender. Because the chemicals in the water are turning the frogs gay.
+
+-Mooblooms do not have genders and **cannot be bred**.
