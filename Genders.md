@@ -10,6 +10,9 @@ There’s a “Gender Test Strip” item that can be used on equines, camels, ll
 
 -Male sheep will have long or curly horns. Female sheep will have short or no horns. Female sheep can also be milked.
 
+**As Of 1.20.1-1.7**
+Sheep should be gendered via Gender Test Strips, as horns no longer determine gender. (Horns now only determine breed)
+
 -Male pigs will have tusks, females will not. 
 
 -Male chickens have large, long tails, and females have short tails.
