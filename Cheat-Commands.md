@@ -34,6 +34,14 @@ To spawn in an animal with a specific breed, use Breed.
 
 9 SELLE FRANCAIS
 
+10 MARWARI
+
+11 MONGOLIAN
+
+12 SHIRE
+
+13 AKHAL TEKE
+
 ## **Examples for coat numbers (horses):**
 
 0 BAY
