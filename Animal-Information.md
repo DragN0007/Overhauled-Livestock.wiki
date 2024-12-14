@@ -14,11 +14,26 @@ Overhauled horses come in over 1000+ different variants and 7 different breeds. 
 
 -Thoroughbred
 
--Friesian (1.20.1)
+**(1.20.1+) v**
 
--Irish Cob (1.20.1)
+-Friesian
 
--American Quarter (1.20.1)
+-Irish Cob
+
+-American Quarter
+
+-Percheron
+
+-Selle Francais
+
+-Marwari
+
+-Mongolian
+
+-Shire
+
+-Akhal-Teke
+
 
 The Mustang spawns naturally in the world and can be bred for a 1-in-5 chance of getting a random breed.
 
