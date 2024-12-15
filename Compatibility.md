@@ -21,4 +21,4 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 
 -Respawning Animals
 
--Biomes O Plenty (Trees?)
+-Improved Mobs
