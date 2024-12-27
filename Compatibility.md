@@ -15,8 +15,6 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 
 ## Known Incompatibilities
 
--Productive Bees
-
 -Mythic Mounts
 
 -Respawning Animals
