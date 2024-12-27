@@ -22,3 +22,5 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 -Respawning Animals
 
 -Improved Mobs
+
+-Biomes O Plenty (sapling growth crash)
