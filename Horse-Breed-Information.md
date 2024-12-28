@@ -120,7 +120,7 @@ Base Jump Strength: 0.25
 
 Base Speed: 0.15
 
-Saddlebag Size: 9 Slots
+Saddlebag Size: 15 Slots
 
 ![percheron](https://github.com/user-attachments/assets/94a7d6a0-9d03-4103-9a81-3442b699e091)
 
@@ -132,7 +132,7 @@ Base Jump Strength: 0.4
 
 Base Speed: 0.2
 
-Saddlebag Size: 15 Slots
+Saddlebag Size: 9 Slots
 
 ![marwari](https://github.com/user-attachments/assets/24053557-2435-4665-833b-a6317896ad49)
 
@@ -156,7 +156,7 @@ Base Jump Strength: 0.2
 
 Base Speed: 0.2
 
-Saddlebag Size: 12 Slots
+Saddlebag Size: 15 Slots
 
 ![shire](https://github.com/user-attachments/assets/c9c6067e-a0bf-4acb-b510-796172c06024)
 
