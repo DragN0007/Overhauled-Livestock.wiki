@@ -26,3 +26,5 @@ Sheep should be gendered via Gender Test Strips, as horns no longer determine ge
 -Frogs have no gender. Because the chemicals in the water are turning the frogs gay.
 
 -Mooblooms are visually all female and **cannot be bred**.
+
+-Caribou have a gender icon in their GUI. Otherwise, females have smaller antlers than males.
