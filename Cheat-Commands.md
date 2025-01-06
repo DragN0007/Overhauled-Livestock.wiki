@@ -106,6 +106,14 @@ To spawn in an animal with a specific breed, use Breed.
 
 30 CREAM
 
+31 RED_DUN
+
+32 BAY_DUN
+
+33 GRULLA
+
+34 BLUE_DUN
+
 ## **Examples for pattern numbers (horses):**
 
 0 NONE
