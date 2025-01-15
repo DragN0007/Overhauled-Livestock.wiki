@@ -15,10 +15,12 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 
 ## Known Incompatibilities
 
--Mythic Mounts
+-Mystic Mounts
 
 -Respawning Animals
 
 -Improved Mobs
 
 -Biomes O Plenty (sapling growth crash)
+
+-Just Enough Breeding
