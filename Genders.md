@@ -15,7 +15,7 @@ Sheep should be gendered via Gender Test Strips, as horns no longer determine ge
 
 -Male pigs will have tusks, females will not. 
 
--Male chickens have large, long tails, and females have short tails.
+-Male chickens have large, long tails, and females have short tails. The breed of the laid egg is determined by the hen, NOT the rooster.
 
 -Rabbits have no dimorphism. Test strips are the best way to go.
 
