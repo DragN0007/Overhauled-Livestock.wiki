@@ -114,6 +114,8 @@ To spawn in an animal with a specific breed, use Breed.
 
 34 BLUE_DUN
 
+35 CINNAMON
+
 ## **Examples for pattern numbers (horses):**
 
 0 NONE
@@ -195,3 +197,7 @@ To spawn in an animal with a specific breed, use Breed.
 38 RABICANO
 
 39 SNOWCAP
+
+40 HALF_BALD
+
+41 PINK_NOSE_APPALOOSA
