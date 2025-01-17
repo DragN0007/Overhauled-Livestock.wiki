@@ -103,6 +103,8 @@ As of 1.20.1-2.1, chickens now come in 6 different breeds.
 
 -Sussex Silkie (Cream Eggs)
 
+The egg laying cooldown on O-Chickens, as of 1.20.1-2.1, is 10-15 minutes rather than the vanilla 5-10 minutes. However, this is configurable in the config.
+
 
 ## The Rabbit
 
