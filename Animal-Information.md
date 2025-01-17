@@ -46,6 +46,18 @@ O-Cows drop lots of meat, leather, and bones. They also come in over 400 differe
 
 O-Cows naturally run from O-Horses, and herd with eachother. You can use this to your advantage to drive up to 8 cattle in a herd with your horse.
 
+As of 1.20.1-1.7, cows now come in 5 different breeds:
+
+-Angus
+
+-Longhorn
+
+-Brahman
+
+-Mini
+
+-Highland
+
 
 ## The Donkey & The Mule
 
@@ -109,6 +121,16 @@ The egg laying cooldown on O-Chickens, as of 1.20.1-2.1, is 10-15 minutes rather
 ## The Rabbit
 
 O-Rabbits drop rabbit hide and meat. They can also be bred to have different patterns and tamed with veggies. While they won’t follow you, you can make them stay by right-clicking them.
+
+As of 1.20.1-1.7, rabbits now come in 4 different breeds:
+
+Default
+
+Lop
+
+Dwarf
+
+Giant
 
 ## The Camel (1.20.1)
 
