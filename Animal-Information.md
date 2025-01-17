@@ -89,7 +89,19 @@ O-Salmon and O-Cod drop themselves still, but they also drop bonemeal, fish oil,
 
 O-Chickens drop meat, feathers, and bones. They also come in many different variants, and lay eggs like usual.
 
-You can use eggs to make Egg Salad.
+As of 1.20.1-2.1, chickens now come in 6 different breeds.
+
+-Leghorn (White Eggs)
+
+-Ameraucana (Teal Eggs)
+
+-Cream Legbar (Blue Eggs)
+
+-Marans (Chocolate Brown Eggs)
+
+-Olive Egger (Olive Eggs)
+
+-Sussex Silkie (Cream Eggs)
 
 
 ## The Rabbit
