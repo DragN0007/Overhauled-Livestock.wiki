@@ -35,3 +35,7 @@ This config is removed in 1.3+, as you can now shear the chests off of any overh
 As of 2.1, there are cooldowns on both chickens and milk-able animals for their biproducts. They can be changed to take longer or shorter, in ticks.
 
 Default for Milking Cooldown is 10 minutes (12000 ticks). Default for Egg Laying Cooldown is 10-15 minutes (12000 + 6000 ticks).
+
+## Egg Lay Amount (1.20.1)
+
+As of 2.1, hens now lay 3 (default) fertilized eggs of their respective breed when bred. This can be changed to be as high or low as you'd like. 
