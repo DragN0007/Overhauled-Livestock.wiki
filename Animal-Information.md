@@ -103,7 +103,7 @@ O-Salmon and O-Cod drop themselves still, but they also drop bonemeal, fish oil,
 
 O-Chickens drop meat, feathers, and bones. They also come in many different variants, and lay eggs like usual.
 
-As of 1.20.1-2.1, chickens now come in 6 different breeds.
+As of 1.20.1-2.1, chickens now come in 6 different breeds and lay 3 eggs when bred.
 
 -Leghorn (White Eggs)
 
