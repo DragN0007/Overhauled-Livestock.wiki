@@ -2,7 +2,7 @@
 
 O-Horses can carry your saddlebags, as they’re quite a bit bigger than vanilla horses. They also have the potential to run faster, depending on if you find yourself a swift one. O-Horses, when saddled, stay where you left them (ground tie) and don’t wander off, unlike their vanilla counterparts.
 
-Overhauled horses come in over 1000+ different variants and 7 different breeds. These breeds include:
+Overhauled horses come in over 1000+ different variant-marking combinations and multiple different breeds. These breeds include:
 
 -Mustang
 
