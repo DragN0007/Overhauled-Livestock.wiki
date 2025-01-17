@@ -2,7 +2,7 @@
 
 O-Horses can carry your saddlebags, as they’re quite a bit bigger than vanilla horses. They also have the potential to run faster, depending on if you find yourself a swift one. O-Horses, when saddled, stay where you left them (ground tie) and don’t wander off, unlike their vanilla counterparts.
 
-Overhauled horses come in over 1000+ different variant-marking combinations and multiple different breeds. These breeds include:
+Overhauled horses come in over 1700+ different variant-marking combinations and multiple different breeds. These breeds include:
 
 -Mustang
 
@@ -55,6 +55,13 @@ O-Donkeys and O-Mules can come in as many patterns as horses. However, wild donk
 
 Baby O-Mules can take on the pattern from the horse parent or the donkey parent.
 
+O-Mules, as of 1.20.1-2.1, now have 3 body types:
+
+-Miniature (bred with a Pony parent)
+
+-Stock (bred with a Stock, Warmblood, or Racer horse parent)
+
+-Draft (bred with a Draft or Coldblood horse parent)
 
 ## The Sheep
 
