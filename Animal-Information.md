@@ -63,6 +63,8 @@ O-Mules, as of 1.20.1-2.1, now have 3 body types:
 
 -Draft (bred with a Draft or Coldblood horse parent)
 
+Mule body types are simply cosmetic/ visual.
+
 ## The Sheep
 
 O-Sheep drop wool, meat, and bones. They can also be sheared, and milked for sheep cheese.
