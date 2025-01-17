@@ -58,6 +58,8 @@ As of 1.20.1-1.7, cows now come in 5 different breeds:
 
 -Highland
 
+The milking cooldown on O-Cows, as of 1.20.1-2.1, is 10 minutes. However, this is configurable.
+
 
 ## The Donkey & The Mule
 
@@ -115,7 +117,7 @@ As of 1.20.1-2.1, chickens now come in 6 different breeds.
 
 -Sussex Silkie (Cream Eggs)
 
-The egg laying cooldown on O-Chickens, as of 1.20.1-2.1, is 10-15 minutes rather than the vanilla 5-10 minutes. However, this is configurable in the config.
+The egg laying cooldown on O-Chickens, as of 1.20.1-2.1, is 10-15 minutes rather than the vanilla 5-10 minutes. However, this is configurable.
 
 
 ## The Rabbit
