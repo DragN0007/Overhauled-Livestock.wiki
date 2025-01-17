@@ -29,3 +29,9 @@ As of 1.5, you can now modify animal herding or turn it off completely. You can 
 ## Render Horse Saddlebags (1.2-)
 
 This config is removed in 1.3+, as you can now shear the chests off of any overhauled mounts. However, in any versions before that, the Render Horse Saddlebags config could be used to turn off the chests (visually) on any saddlebagged o-mount. 
+
+## Cooldown Configs (1.20.1)
+
+As of 2.1, there are cooldowns on both chickens and milk-able animals for their biproducts. They can be changed to take longer or shorter, in ticks.
+
+Default for Milking Cooldown is 10 minutes (12000 ticks). Default for Egg Laying Cooldown is 10-15 minutes (12000 + 6000 ticks).
