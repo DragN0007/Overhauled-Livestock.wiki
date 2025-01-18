@@ -278,31 +278,22 @@ To spawn in an animal with a specific breed, use Breed.
 ![image](https://github.com/user-attachments/assets/37929fa3-43a0-4e9b-9c75-6517437ca14b)
 
 41 PINK_NOSE_APPALOOSA
-![image](https://github.com/user-attachments/assets/f989cc7b-6b7b-442d-aa18-24bc654e282a)
 
 42 PINK_NOSE_BALD
-![image](https://github.com/user-attachments/assets/223cf66c-4cea-49d5-8567-f1cc568e7cdd)
 
 43 PINK_NOSE_BLAZE
-![image](https://github.com/user-attachments/assets/5b90ec3f-30e7-49d6-861f-7c97364f74d3)
 
 44 PINK_NOSE_FEW_SPOT_LEOPARD
-![image](https://github.com/user-attachments/assets/435d3ed5-4fcb-4d27-bbad-30be2de2ab56)
 
 45 PINK_NOSE_HALF_BALD
-![image](https://github.com/user-attachments/assets/c61276f4-bae3-4eb0-a3b2-634896aaa393)
 
 46 PINK_NOSE_LEOPARD
-![image](https://github.com/user-attachments/assets/328432bf-3a24-4fbb-8fdd-36da24caa717)
 
 47 PINK_NOSE_OVERO
-![image](https://github.com/user-attachments/assets/391a18cb-cbb2-4639-aef2-bf2b08a70e93)
 
 48 PINK_NOSE_PURE_WHITE
-![image](https://github.com/user-attachments/assets/84f9db9e-1b97-47a6-af7f-61b73748fd6b)
 
 49 PINK_NOSE_SNIP
-![image](https://github.com/user-attachments/assets/349384e4-a3cc-48bb-a1bd-6c148e446754)
 
 50 PINK_NOSE_SPLASH_OVERO
 
