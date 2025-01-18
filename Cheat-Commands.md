@@ -104,6 +104,7 @@ To spawn in an animal with a specific breed, use Breed.
 19 PALAMINO
 ![image](https://github.com/user-attachments/assets/7e873e46-32c5-4f33-94c5-8fdd09452e5f)
 
+
 20 PALAMINO_ORANGE
 ![image](https://github.com/user-attachments/assets/13e5b6f7-2343-46d9-805c-e98973850924)
 
