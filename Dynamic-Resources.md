@@ -7,8 +7,7 @@ you may ***not*** use models, textures, animations, or any other assets in your 
 Altering and re-distribution/ sale of my assets is not permitted, under any circumstance.
 
 You also may ***not*** sell my assets or anything pertaining to, or within my mod(s), in your own shop for real
-currency. This includes the selling and buying of textures, creatures, items, blocks, and anything in-between in 'server
-shops' or websites for real money.
+currency. This includes the selling and buying of textures, creatures, items, blocks, and anything in-between in 'server shops' or websites for real money. (In-game currency sales are fine, as long as it's not a premium/ buy-only currency.)
 
 Dynamic Texture Packs are okay, and encouraged, provided they're free. You may also post them publicly to CurseForge!
 
