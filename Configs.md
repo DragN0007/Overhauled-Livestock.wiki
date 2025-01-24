@@ -42,4 +42,4 @@ As of 2.1, hens now lay 3 (default) fertilized eggs of their respective breed wh
 
 ## Ground Tie
 
-As of 2.1, you can turn off the "Ground Tie" ability for O-Mounts. If turned off, mounts will still _visually_ ground tie, but can and will move around despite this. If kept on, mounts will stay put in their spot if saddled and dismounted.
+As of 2.1, you can turn off the "Ground Tie" ability for O-Mounts. If turned off, mounts will no longer visually or physically ground tie and will move around if saddled. If kept on, mounts will stay put in their spot if saddled and dismounted.
