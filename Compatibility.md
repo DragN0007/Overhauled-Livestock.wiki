@@ -15,12 +15,12 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 
 ## Known Incompatibilities
 
--Mystic Mounts (Fixed in 1.20.1-2.1)
+-Mystic Mounts **(Fixed in 1.20.1-2.1)**
 
 -Respawning Animals
 
 -Improved Mobs
 
--Biomes O Plenty (sapling growth crash) (Fixed in 2.1)
+-Biomes O Plenty (sapling growth crash) **(Fixed in 2.1)**
 
 -Just Enough Breeding
