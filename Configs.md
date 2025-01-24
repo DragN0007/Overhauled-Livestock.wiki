@@ -38,4 +38,8 @@ Default for Milking Cooldown is 10 minutes (12000 ticks). Default for Egg Laying
 
 ## Egg Lay Amount (1.20.1)
 
-As of 2.1, hens now lay 3 (default) fertilized eggs of their respective breed when bred. This can be changed to be as high or low as you'd like. 
+As of 2.1, hens now lay 3 (default) fertilized eggs of their respective breed when bred. This can be changed to be as high or low as you'd like.
+
+## Ground Tie
+
+As of 2.1, you can turn off the "Ground Tie" ability for O-Mounts. If turned off, mounts will still _visually_ ground tie, but can and will move around despite this. If kept on, mounts will stay put in their spot if saddled and dismounted.
