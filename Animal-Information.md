@@ -14,8 +14,6 @@ Overhauled horses come in over 1700+ different variant-marking combinations and 
 
 -Thoroughbred
 
-**(1.20.1+) v**
-
 -Friesian
 
 -Irish Cob
@@ -140,6 +138,12 @@ O-Camels are exclusive to 1.20.1(+) versions. They drop meat, leather, and bones
 
 They come in lots of different patterns and colors. You can tame and breed Camels with cacti.
 
+## The Bee
+
+O-Bees do the same things as vanilla bees. However, they're much smaller and can come in 7 different species as of 2.1.
+
+Some species, such as the Honey Bee, are even smaller than the average Bumblebee.
+
 ## The Ox
 
 Oxen are large, stout male cattle that can carry saddlebags and be saddled. Oxen can hold far more than a horse, but they’re pretty slow and can’t be armored or carpeted. There’s a 1-in-5 chance to breed an Ox with two parent cows. Oxen can also provide milk, and can be killed for even more meat than cows. 
@@ -185,6 +189,8 @@ Sweet Berry (2% Chance in Taigas and Snowy Taigas)
 Glow Berry (2% Chance in Swamps and Dark Forests)
 
 Azalea (2% Chance in Forests and Birch Forests)
+
+Peach (2% Chance in Savannahs as long as That's Just Peachy is installed)
 
 Most Natural Flowers (30% Chance in Flower Forests and Sunflower Plains)
 
