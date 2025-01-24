@@ -11,8 +11,6 @@ It should also be compatible with any biome-changing mods, since O-Animals simpl
 
 _LO may not be compatible with other mods that also replace animal spawning with revamped/ overhauled/ different ones. If you want to use this mod with another farm animal overhaul, I would personally turn off one or the other’s spawning just in case._
 
-LO is addon-friendly! If you have an issue while making your own addon for it, let me know on Discord and I’ll try my best to help.
-
 If you have any compat suggestions, you can suggest them in the Discord :)
 
 ## Known Incompatibilities
