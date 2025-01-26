@@ -92,9 +92,16 @@ Vanilla pigs and O-Pigs have a lot in common. The only difference is that O-Pigs
 O-Llamas can carry your items just like vanilla llamas. They can also be milked for llama cheese, and killed for meat and wool.
 
 
+## The Bee
+
+O-Bees do the same things as vanilla bees. However, they're much smaller and can come in 7 different species as of 2.1.
+
+Some species, such as the Honey Bee, are even smaller than the average Bumblebee.
+
+
 ## The Salmon & The Cod
 
-O-Salmon and O-Cod drop themselves still, but they also drop bonemeal, fish oil, and sometimes roe. Fish Oil can be used for weak regeneration.
+O-Salmon and O-Cod drop themselves still, but they also drop bonemeal, fish oil, and sometimes roe. Fish Oil can be used for weak regeneration.]
 
 
 ## The Chicken
@@ -137,12 +144,6 @@ Giant
 O-Camels are exclusive to 1.20.1(+) versions. They drop meat, leather, and bones, and can be saddled and ridden, along with carpeted. Camels are far faster than horses on sand, and can be right-clicked with a bucket every 5 minutes~ for water. Camels are also immune to cactus damage.
 
 They come in lots of different patterns and colors. You can tame and breed Camels with cacti.
-
-## The Bee
-
-O-Bees do the same things as vanilla bees. However, they're much smaller and can come in 7 different species as of 2.1.
-
-Some species, such as the Honey Bee, are even smaller than the average Bumblebee.
 
 ## The Ox
 
