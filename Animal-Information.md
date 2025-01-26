@@ -172,27 +172,27 @@ Tadpole models are revamped to be much smaller than the original ones. They look
 
 Mooblooms come in lots of different plant variants. These include:
 
-Wheat (2% Chance in Plains)
+Wheat (2% Chance in Plains). Can be milked with a Bowl.
 
-Pumpkin (2% Chance in Forests)
+Pumpkin (2% Chance in Forests). Can be milked with a Bowl.
 
-Melon (2% Chance in Jungles, Sparse Jungles, and Savannahs)
+Melon (2% Chance in Jungles, Sparse Jungles, and Savannahs). Can be milked with a Bowl.
 
-Carrot (2% Chance in Plains)
+Carrot (2% Chance in Plains). Can be milked with a Bowl.
 
-Beetroot (2% Chance in Meadows)
+Beetroot (2% Chance in Meadows). Can be milked with a Bowl.
 
-Potato (2% Chance in Meadows)
+Potato (2% Chance in Meadows). Can be milked with a Bowl.
 
-Sweet Berry (2% Chance in Taigas and Snowy Taigas)
+Sweet Berry (2% Chance in Taigas and Snowy Taigas). Bowl.
 
-Glow Berry (2% Chance in Swamps and Dark Forests)
+Glow Berry (2% Chance in Swamps and Dark Forests). Bowl.
 
-Azalea (2% Chance in Forests and Birch Forests)
+Azalea (2% Chance in Forests and Birch Forests). Cannot be milked.
 
-Peach (2% Chance in Savannahs as long as That's Just Peachy is installed)
+Most Natural Flowers (30% Chance in Flower Forests and Sunflower Plains). Cannot be milked.
 
-Most Natural Flowers (30% Chance in Flower Forests and Sunflower Plains)
+Peach (2% Chance in Savannahs as long as That's Just Peachy is installed). Can be milked with a Glass Bottle.
 
 Crop Mooblooms, such as Wheat, Pumpkin, Melon, Beetroot, Carrot, Potato, and Sweet Berry Mooblooms grow their same crop type within a 5x5 radius around them twice as fast as usual crop growth. Just let them wander the field and they'll grow their crops faster than normal!
 
