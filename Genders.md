@@ -21,6 +21,8 @@ Sheep should be gendered via Gender Test Strips, as horns no longer determine ge
 
 -Llamas have no dimorphism. Test strips are the best way to go.
 
+-Bees have no gender and can be bred normally.
+
 -Mountain Goats have two types of horns. Large, curly horns indicate a male, and thin, straight horns indicate a female.
 
 -Frogs have no gender. Because the chemicals in the water are turning the frogs gay.
