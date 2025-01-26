@@ -184,9 +184,9 @@ Mooblooms come in lots of different plant variants. These include:
 
 -Potato (2% Chance in Meadows). Can be milked with a Bowl.
 
--Sweet Berry (2% Chance in Taigas and Snowy Taigas). Bowl.
+-Sweet Berry (2% Chance in Taigas and Snowy Taigas). Can be milked with a Bowl.
 
--Glow Berry (2% Chance in Swamps and Dark Forests). Bowl.
+-Glow Berry (2% Chance in Swamps and Dark Forests). Can be milked with a Bowl.
 
 -Azalea (2% Chance in Forests and Birch Forests). Cannot be milked.
 
