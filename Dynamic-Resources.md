@@ -19,6 +19,8 @@ No coding from you required. It's as simple as a texture pack!
 I would suggest putting the pack server-side and having your players always have it on. If they remove it
 and re-enable it, and they still can't see the texture, they should restart their game.
 
+The only downside to this method of creating a resource pack is that dynamic textures can’t spawn naturally in-game, and must be spawned via commands.
+
 ### Make sure to set your resource pack up correctly.
 Import the GeckoLib geo models into Blockbench and create your texture.
 
