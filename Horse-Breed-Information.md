@@ -58,7 +58,7 @@ Base Health: 13
 
 Base Jump Strength: 0.35
 
-Base Speed: 0.25
+Base Speed: 0.28
 
 Saddlebag Size: 3 Slots
 
@@ -166,7 +166,7 @@ Base Health: 15
 
 Base Jump Strength: 0.3
 
-Base Speed: 0.25
+Base Speed: 0.3
 
 Saddlebag Size: 3 Slots
 
