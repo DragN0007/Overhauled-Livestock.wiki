@@ -43,3 +43,11 @@ As of 2.1, hens now lay 3 (default) fertilized eggs of their respective breed wh
 ## Ground Tie
 
 As of 2.1, you can turn off the "Ground Tie" ability for O-Mounts. If turned off, mounts will no longer visually or physically ground tie and will move around if saddled. If kept on, mounts will stay put in their spot if saddled and dismounted.
+
+## Legacy Horse Saddles (1.20.1)
+
+2.1 added a new design to horse saddles. If turned to true, this config will render in the pre-2.1 saddle models instead. 
+
+## Horse Saddle Extras (1.20.1)
+
+As of 2.1, you can now choose to remove the breast collar and hip straps from horse saddles with this config, for a more vanilla-style saddle.
