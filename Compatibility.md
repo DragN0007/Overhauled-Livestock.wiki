@@ -11,6 +11,8 @@ It should also be compatible with any biome-changing mods, since O-Animals simpl
 
 -LO *is* compatible with Genetic Animals, as long as you change their config so that their animals spawn separately instead of replacing vanilla animals.
 
+-Compatible with Horse Combat Controls
+
 If you have any compat suggestions, you can suggest them in the Discord :)
 
 ## Known Incompatibilities
