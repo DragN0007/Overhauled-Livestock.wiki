@@ -9,7 +9,7 @@ It should also be compatible with any biome-changing mods, since O-Animals simpl
 
 -If That's Just Peachy is installed alongside LO, there's a small chance for Peach Mooblooms to spawn in Savannah biomes.
 
-_LO may not be compatible with other mods that also replace animal spawning with revamped/ overhauled/ different ones. If you want to use this mod with another farm animal overhaul, I would personally turn off one or the other’s spawning just in case._
+-LO *is* compatible with Genetic Animals, as long as you change their config so that their animals spawn separately instead of replacing vanilla animals.
 
 If you have any compat suggestions, you can suggest them in the Discord :)
 
