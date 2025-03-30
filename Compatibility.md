@@ -13,6 +13,8 @@ It should also be compatible with any biome-changing mods, since O-Animals simpl
 
 -Compatible with Horse Combat Controls
 
+-Semi-Compatible with TerraFirmaCraft (active development)
+
 If you have any compat suggestions, you can suggest them in the Discord :)
 
 ## Known Incompatibilities
