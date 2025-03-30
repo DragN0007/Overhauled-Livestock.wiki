@@ -19,12 +19,10 @@ If you have any compat suggestions, you can suggest them in the Discord :)
 
 -ANY Forge -> Fabric connector (such as Synitra)
 
--Mystic Mounts **(Fixed in 1.20.1-2.1)**
+-CarryOn (putting entities on O-Mounts specifically)
 
 -Respawning Animals
 
 -Improved Mobs
-
--Biomes O Plenty (sapling growth crash) **(Fixed in 2.1)**
 
 -Just Enough Breeding
