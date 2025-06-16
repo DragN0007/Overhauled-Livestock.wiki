@@ -1,4 +1,6 @@
-## Welcome to the Livestock Overhaul wiki!
+## Welcome to the (old) Livestock Overhaul wiki!
+
+Find the new Wiki (1.20.1-2.8+) here: https://github.com/DragN0007/Overhauled-Livestock-1.20.1/wiki
 
 Here, you'll find different things about Livestock Overhaul, like information on animals, compatibility, and mount controls.
 
